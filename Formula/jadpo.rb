@@ -1,25 +1,25 @@
 class Jadpo < Formula
   desc "The jadpo command"
   homepage "https://github.com/jadpo-dev/jadpo"
-  version "0.10.0"
+  version "0.10.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/jadpo-dev/jadpo/releases/download/v0.10.0/jadpo-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "4dc70f0870d8e3fb2b25bb525b663a28bb677cab30d79732815c4a80422e0788"
+      url "https://github.com/jadpo-dev/jadpo/releases/download/v0.10.1/jadpo-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "c8731940f29cd17e1d17694213f1f7803f9cae544a4fc1492a824181b4db8b66"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jadpo-dev/jadpo/releases/download/v0.10.0/jadpo-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "95e887d8ab8543335b2a0fa4fdc22d3a5c2c3d4f19c82e0d617cef6ea25d76de"
+      url "https://github.com/jadpo-dev/jadpo/releases/download/v0.10.1/jadpo-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "fe1c93bb7e07012586976346256c6a098bf4a311cdc676d5f33ea885e7a6f82d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/jadpo-dev/jadpo/releases/download/v0.10.0/jadpo-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "57a0f0e9f5a9f63734d3da73afc8ad5d8b61faf6274ec5c4330ba428c0b1fb88"
+      url "https://github.com/jadpo-dev/jadpo/releases/download/v0.10.1/jadpo-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1ab2883ba5f4a13afb3fcfea0120626666cd7852ef0468e3c5a033fd391e8b75"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jadpo-dev/jadpo/releases/download/v0.10.0/jadpo-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7b1f56665313bb735e1eea9384d6ff4664c01b1cf63bcbbfa24d413a8717216d"
+      url "https://github.com/jadpo-dev/jadpo/releases/download/v0.10.1/jadpo-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5e42dbd4269db76c7920531fa29c520b40bad4338b329d7a331ca71ebc2490ff"
     end
   end
   license "Apache-2.0"
